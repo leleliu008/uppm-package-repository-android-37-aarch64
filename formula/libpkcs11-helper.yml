@@ -1,5 +1,5 @@
 summary: Library to simplify the interaction with PKCS#11
 webpage: https://github.com/OpenSC/pkcs11-helper
 version: 1.31.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libpkcs11-helper-1.31.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: aa41f7670eada20c904555523719b03fe7e4e6e2b49a6e883fdb515ba2724000
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libpkcs11-helper-1.31.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: dc6ca5b0b30a702ef44f7b65dbb218671f109d4c5072bd381b35375eca07a234

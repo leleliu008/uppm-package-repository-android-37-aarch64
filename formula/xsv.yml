@@ -1,5 +1,5 @@
 summary: Fast CSV toolkit written in Rust
 webpage: https://github.com/BurntSushi/xsv
 version: 0.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/xsv-0.13.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 8889803ac8fc628f7ca3cfaf1e999c6aee80ec9207573d05c7421924b11df50d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/xsv-0.13.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 2271e729c8487a61c7064fc885264206cdad2c8fc28b2309c289fc87fd8a3057

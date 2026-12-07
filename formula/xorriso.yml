@@ -1,5 +1,5 @@
 summary: ISO9660+RR manipulation tool
 webpage: https://www.gnu.org/software/xorriso
 version: 1.5.8.pl02
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/xorriso-1.5.8.pl02-android-37-arm64-v8a.release.tar.xz
-bin-sha: d483cfc2033a638c7c0b64e03bbd94c7d4217307f09f2018e2fdeb20a844ad95
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/xorriso-1.5.8.pl02-android-37-arm64-v8a.release.tar.xz
+bin-sha: fcc11badea17e7324dbb58e19ae030e51b18e4c4cbfa143101063f2da1a4b6b8

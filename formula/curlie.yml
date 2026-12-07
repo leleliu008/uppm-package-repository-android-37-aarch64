@@ -1,5 +1,5 @@
 summary: Power of curl, ease of use of httpie
 webpage: https://curlie.io
 version: 1.8.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/curlie-1.8.2-android-37-arm64-v8a.release.tar.xz
-bin-sha: 202594bdf521bb136700b4082340c640733f4b5e32ba6630fab05ad7e2f4aa57
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/curlie-1.8.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: 3d496e76681629fa92980a43142e26aa34c746fcfdc929b3eabf18f52a7037ab

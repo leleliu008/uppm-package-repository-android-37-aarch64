@@ -1,5 +1,5 @@
 summary: A command-line tool for generating scripting interfaces to C/C++ code
 webpage: https://www.swig.org/
 version: 4.5.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/swig-4.5.1-android-37-arm64-v8a.release.tar.xz
-bin-sha: 8308d06b49874cb9c71aa00023f1668646b7ea60c4bb10d3c12fae90977c01c4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/swig-4.5.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 1681b38d39046b7cee7ea98b1cf3825efa03da1749666d94eb125047b6f449d0

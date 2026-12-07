@@ -1,5 +1,5 @@
 summary: Draw boxes around text
 webpage: https://boxes.thomasjensen.com/
 version: 2.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/boxes-2.3.2-android-37-arm64-v8a.release.tar.xz
-bin-sha: 6335bc0ad90d57b1bc746f15d6bfcd9aec1c200b5f4f547409bc435c2a290c52
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/boxes-2.3.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: 97f763a798fa6080c6bddb20d0ef20631b701f62a1e0e0bd0217cef09330081f

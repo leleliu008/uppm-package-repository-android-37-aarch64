@@ -1,5 +1,5 @@
 summary: C99 library for parsing HTML5
 webpage: https://codeberg.org/gumbo-parser/gumbo-parser
 version: 0.14.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libgumbo-0.14.1-android-37-arm64-v8a.release.tar.xz
-bin-sha: ed3ccd5e36dc234bd8586514497e7a65d27af32bebeb965a9aca00af11b2f172
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libgumbo-0.14.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: b93006c585d3329c0adfcd4fecab137afcfc3594a9e55d19d3b20e2d5990bf47

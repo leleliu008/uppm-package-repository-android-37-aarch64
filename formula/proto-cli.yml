@@ -1,5 +1,5 @@
 summary: A multi-language version manager, a unified toolchain
 webpage: https://moonrepo.dev/proto
-version: 0.64.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/proto-cli-0.64.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 352f510f884ee67cc5af3b80c29005c976b5b96ae9acea9f278957cace3b7172
+version: 0.64.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/proto-cli-0.64.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: e4463f611c514cdeaf2f57ac28613471e9b8bb41e838e4cb638937b9dd4b593a

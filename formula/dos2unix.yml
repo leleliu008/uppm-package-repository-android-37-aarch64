@@ -1,5 +1,5 @@
 summary: Convert text between DOS, UNIX, and Mac formats
 webpage: https://waterlander.net/dos2unix/
 version: 7.5.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/dos2unix-7.5.7-android-37-arm64-v8a.release.tar.xz
-bin-sha: e75e34991a9268bb79282d95276f98839840d6cb2aab1d11cf5b054ab3d34415
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/dos2unix-7.5.7-android-37-arm64-v8a.release.tar.xz
+bin-sha: ed45640c67f419d81b7e684b61e3a1f13bd4410be63e012aad7a8c412d393cdd

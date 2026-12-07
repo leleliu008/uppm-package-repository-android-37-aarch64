@@ -1,5 +1,5 @@
 summary: A fast disk usage analyzer
 webpage: https://github.com/Byron/dua-cli
-version: 3.0.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/dua-3.0.3-android-37-arm64-v8a.release.tar.xz
-bin-sha: 00d0ebeed02838a4c4c6ce0b918cd7f21dfb5307adc649baa0dca8bafd42fe75
+version: 3.1.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/dua-3.1.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 21a87faf701a8c826573fce70ad707cf03d12a83ce3740acfec8d682302846ff

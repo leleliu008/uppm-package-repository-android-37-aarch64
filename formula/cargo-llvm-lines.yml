@@ -1,5 +1,5 @@
 summary: Count lines of LLVM IR per generic function
 webpage: https://github.com/dtolnay/cargo-llvm-lines
 version: 0.4.48
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/cargo-llvm-lines-0.4.48-android-37-arm64-v8a.release.tar.xz
-bin-sha: 12730f2d1eb2b445ce836cbd71fabfc54e95e6f8e604964da3808f55f94cbbb6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/cargo-llvm-lines-0.4.48-android-37-arm64-v8a.release.tar.xz
+bin-sha: 91b097ff24de587d26e6e48519408e2acba5eabc2a91ea76e564e81dfe63ddd4

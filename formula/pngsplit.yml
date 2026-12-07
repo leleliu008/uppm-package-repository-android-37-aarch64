@@ -1,5 +1,5 @@
 summary: Print info and check PNG, JNG, and MNG files
 webpage: http://www.libpng.org/pub/png/apps/pngcheck.html
 version: 3.0.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/pngsplit-3.0.3-android-37-arm64-v8a.release.tar.xz
-bin-sha: fc47af1e2390714740ef83cfa4b2a6be8e9f8c53062bf29e50bdcaeac8bd462a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/pngsplit-3.0.3-android-37-arm64-v8a.release.tar.xz
+bin-sha: bc5f2ef058f9d773bdf19b7bbf481beec1233fad526582ccc7abbf088c824201

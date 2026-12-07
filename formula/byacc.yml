@@ -1,5 +1,5 @@
 summary: (Arguably) the best yacc variant
 webpage: https://invisible-island.net/byacc/
 version: 20260126
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/byacc-20260126-android-37-arm64-v8a.release.tar.xz
-bin-sha: b4fe5979123771cb92ff3e859a599ea38b64786f8be2bbf39e91cc656dd7b8f6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/byacc-20260126-android-37-arm64-v8a.release.tar.xz
+bin-sha: f4084156ad642c58cc146abc0ef18ac9e3e07544990e93f8f1173d34e084111f

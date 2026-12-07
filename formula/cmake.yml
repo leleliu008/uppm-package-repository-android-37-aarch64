@@ -1,5 +1,5 @@
 summary: Cross-platform make
 webpage: https://www.cmake.org/
-version: 4.4.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/cmake-4.4.5-android-37-arm64-v8a.release.tar.xz
-bin-sha: 54be24c76d6428aae2ae4e9bd06e285720e6ab7c349e390978449df46fd5d78f
+version: 4.5.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/cmake-4.5.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 647183a531cc5c87ae92e11bb2f80a764b9372b7107e97c346a6e4e400a305b3

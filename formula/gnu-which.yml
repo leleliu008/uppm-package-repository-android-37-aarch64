@@ -1,5 +1,5 @@
 summary: GNU implementation of which utility
 webpage: https://www.gnu.org/software/which
-version: 2.25
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/gnu-which-2.25-android-37-arm64-v8a.release.tar.xz
-bin-sha: 27edb36d6a3daa01bd703bee9c62214c9151d6a2f49a9178972355af6a36c1a8
+version: 2.26
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/gnu-which-2.26-android-37-arm64-v8a.release.tar.xz
+bin-sha: 8964cccff9147e0cce6e54ac48b955ac72dcfc54af8c2b5616cba6178dcc2b4a

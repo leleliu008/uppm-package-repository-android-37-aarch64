@@ -1,5 +1,5 @@
 summary: UPnP IGD client library and daemon
 webpage: https://miniupnp.tuxfamily.org
 version: 2.3.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libminiupnpc-2.3.5-android-37-arm64-v8a.release.tar.xz
-bin-sha: 25bdb597ccc67aeaa2e29b57a298baac41d9699c3bed622a50d9ea4f8e97d854
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libminiupnpc-2.3.5-android-37-arm64-v8a.release.tar.xz
+bin-sha: fe13aae3a2b5e460d72ce80d952e8a9f37c18b9be55fa29ce7942bc771d1e5bc

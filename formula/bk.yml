@@ -1,5 +1,5 @@
 summary: Terminal Epub reader
 webpage: https://github.com/aeosynth/bk
 version: 0.6.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/bk-0.6.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 0d4a6556b2f975df98cd42e71a63b06789c388d8265ccee0b1fb51f0cf7abf11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/bk-0.6.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 964a718cf911ed7436586f0b16f1cc7e2bb00ade434c0e1835dad5d6f27ab61d

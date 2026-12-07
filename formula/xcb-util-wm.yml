@@ -1,0 +1,5 @@
+summary: Client and window-manager helpers for EWMH and ICCCM
+webpage: https://xcb.freedesktop.org/
+version: 0.4.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/xcb-util-wm-0.4.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: d025684ba209113cbcf7c0b4c6ea08202bd7f2b064512b1665899c0c54260748

@@ -1,5 +1,5 @@
 summary: A collection of over 500 reusable autoconf macros
 webpage: https://savannah.gnu.org/projects/autoconf-archive/
-version: 2024.10.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/autoconf-archive-2024.10.16-android-aarch64.release.tar.xz
-bin-sha: dcc09751ec3802226244c1f97ee2d6dfde33716f61fdfd8d288fda615c9c1ce6
+version: 2026.11.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/autoconf-archive-2026.11.11-android-aarch64.release.tar.xz
+bin-sha: e8a2543b49e5c9529e8ba0b3c61262f830aea104abf2dc82df38b3950a7e318c

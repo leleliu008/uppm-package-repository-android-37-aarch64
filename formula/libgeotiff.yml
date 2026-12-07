@@ -1,5 +1,5 @@
 summary: Library and tools for dealing with GeoTIFF
 webpage: https://github.com/OSGeo/libgeotiff
 version: 1.7.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libgeotiff-1.7.4-android-37-arm64-v8a.release.tar.xz
-bin-sha: f4eb98f10b2781da60a6b6d208fdbc6b2d5b24e08d092417498f510541ad3a86
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libgeotiff-1.7.4-android-37-arm64-v8a.release.tar.xz
+bin-sha: a79407e7a8eeecc7d209afd23a59adf40a874fe44437bb65c1e905615ae897b7

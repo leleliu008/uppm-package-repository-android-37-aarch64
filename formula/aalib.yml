@@ -1,5 +1,5 @@
 summary: A portable ASCII art graphics library
 webpage: https://aa-project.sourceforge.io/aalib/
 version: 1.4rc5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/aalib-1.4rc5-android-37-arm64-v8a.release.tar.xz
-bin-sha: ba73b86b6c3614ebbc77d6a6c1f8d2fa9e97057f89b5d2cbe53bb67dfbb1d502
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/aalib-1.4rc5-android-37-arm64-v8a.release.tar.xz
+bin-sha: c88ae54db4637999b2285c38a7ca3f85a2b69c7e8d89a279a5ece4dc5bf15ba4

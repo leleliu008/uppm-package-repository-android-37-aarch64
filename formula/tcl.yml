@@ -1,5 +1,5 @@
 summary: Tool Command Language
 webpage: https://www.tcl-lang.org
 version: 9.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/tcl-9.1.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 6744305fc0f852475ae32b7dd558bb4c29e7781ea0720899196b6930e5005add
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/tcl-9.1.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 3d1c1e9b11193595febdd633f08e9622e725922b6a1d40c0f2f82db9d6ddc1fe

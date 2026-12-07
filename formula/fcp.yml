@@ -1,5 +1,5 @@
 summary: A significantly faster alternative to the classic Unix cp(1) command
 webpage: https://github.com/Svetlitski/fcp
 version: 0.2.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/fcp-0.2.2-android-37-arm64-v8a.release.tar.xz
-bin-sha: 402bc1cb06b17649d44f6b39728fda3f9f63e57c0041a648be5ecdb04367136c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/fcp-0.2.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: 149cd91f18fe9b5b8794df0a68545d51a9aedef22cee5382dcf7c8fc34b12621

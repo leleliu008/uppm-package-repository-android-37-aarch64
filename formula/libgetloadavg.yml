@@ -1,5 +1,5 @@
 summary: get system load averages
 webpage: https://man7.org/linux/man-pages/man3/getloadavg.3.html
 version: 1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libgetloadavg-1-android-37-arm64-v8a.release.tar.xz
-bin-sha: 58285473e25c4f8af84e54f2a7c4e471215a07d5d94262fd90b9b9135e78bda1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libgetloadavg-1-android-37-arm64-v8a.release.tar.xz
+bin-sha: b72c958c18052f113b6a299b622d8b4e790a8f257d1f1968c4b6c34396fc09a5

@@ -1,5 +1,5 @@
 summary: Universal Prebuild Package Manager
 webpage: https://github.com/leleliu008/uppm
 version: 0.15.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/uppm-0.15.2-android-37-arm64-v8a.release.tar.xz
-bin-sha: 73a1c0107ee611589f3622ec647c80bdd5a84d4533a0866659c5e66ea81c7373
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/uppm-0.15.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: 7bdb25a250f44a9d77539ce4d28bd0ffc3477c2978bac646874c78fedfe453fb

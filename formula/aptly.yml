@@ -1,5 +1,5 @@
 summary: Swiss army knife for Debian repository management
 webpage: https://www.aptly.info/
 version: 1.6.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/aptly-1.6.3-android-37-arm64-v8a.release.tar.xz
-bin-sha: 438226ebe9cd4ceed45b95a820b7185b8073406c056d9abddce851ef9b76b65f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/aptly-1.6.3-android-37-arm64-v8a.release.tar.xz
+bin-sha: 32a86b0708a36fc7b7b8e102d3841f091cf717fefb8f2719d89d264d0b0e2ecd

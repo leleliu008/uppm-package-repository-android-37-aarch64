@@ -1,5 +1,5 @@
 summary: A convenient unified display of the most relevant technical and tag data for video and audio files
 webpage: https://mediaarea.net/
 version: 26.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/mediainfo-26.10-android-37-arm64-v8a.release.tar.xz
-bin-sha: 089ca7fe1c84669edbd7f28ae067a9b65a2da85984020d2a7034e28a229f18e4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/mediainfo-26.10-android-37-arm64-v8a.release.tar.xz
+bin-sha: 4bfeac59fc9e6ae7bcc135876737a0f8ca50f54733c1112a0831b22487bd2475

@@ -1,5 +1,5 @@
 summary: A small man page generator
 webpage: https://sr.ht/~sircmpwn/scdoc/
 version: 1.11.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/scdoc-1.11.5-android-37-arm64-v8a.release.tar.xz
-bin-sha: 86176ccd1b3b7f38b973c31c6593851c22b5e1a6cca66a6a8d4eb4f3dd50d1f5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/scdoc-1.11.5-android-37-arm64-v8a.release.tar.xz
+bin-sha: f04bc54087dca7ab6a9ea38641c9ecd2ab7e152774a71e87a6cf0966fa04b66a

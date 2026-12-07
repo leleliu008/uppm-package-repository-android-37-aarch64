@@ -1,5 +1,5 @@
 summary: GNOME XML library
 webpage: https://gitlab.gnome.org/GNOME/libxml2
 version: 2.15.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libxml2-2.15.4-android-37-arm64-v8a.release.tar.xz
-bin-sha: b706b7950d4801f631cef30939e3fed614dac04d54da2d5a89c6c77f68dfd15e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libxml2-2.15.4-android-37-arm64-v8a.release.tar.xz
+bin-sha: c8599e4c249cda053b632176645743ca8ac313bfb2a8e11d11f6c8e5eeb446a3

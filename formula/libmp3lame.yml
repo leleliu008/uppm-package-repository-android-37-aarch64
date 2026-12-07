@@ -1,5 +1,5 @@
 summary: A high quality MPEG Audio Layer III (MP3) encoder
 webpage: https://lame.sourceforge.io
 version: 4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libmp3lame-4.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 299daaa275dc9e9614f49aaf02809273d4340bca88848dce4c303414ecd5581c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libmp3lame-4.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 2c4d5f9fc402f27a5d38971d4791c651957e7f12bc952acab0dc5b203de4409b

@@ -1,5 +1,5 @@
 summary: Markup-based typesetting system
 webpage: https://typst.app/
 version: 0.15.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/typst-0.15.1-android-37-arm64-v8a.release.tar.xz
-bin-sha: 67f43a00500675c49553222a42ec19e74c456c89e5bae63cc2a9eeab4b334bad
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/typst-0.15.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 16ee6eea3a139c262320712a4c941437d6ba444bc7cedf903c1fa44b131937c0

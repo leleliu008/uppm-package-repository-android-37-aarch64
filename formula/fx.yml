@@ -1,5 +1,5 @@
 summary: Terminal JSON viewer
 webpage: https://fx.wtf
 version: 40.0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/fx-40.0.2-android-37-arm64-v8a.release.tar.xz
-bin-sha: 865dead1eddd1821ec47c2122924c2796b3bc9e5b6b94e78b52d71a8b9314630
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/fx-40.0.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: 0cde47802849cf9ba62d56c45e338b7c521ba27d5d36717229ad7cbe8c8984d7

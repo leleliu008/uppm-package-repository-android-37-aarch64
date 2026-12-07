@@ -1,5 +1,5 @@
 summary: Cat alternative written in Go
 webpage: https://github.com/koki-develop/gat
-version: 0.31.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/gat-0.31.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 902aa7d037dcbc720fd635606f61f9609c66d6d6954b34a0b60416081fa7fd7d
+version: 0.32.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/gat-0.32.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 182771a44dcc911857650a42baf0606bfc1426dc2e38db6aa359c5993b4a2308

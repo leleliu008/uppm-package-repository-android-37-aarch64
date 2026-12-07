@@ -1,5 +1,5 @@
 summary: wordexp(3) implementation
 webpage: https://pubs.opengroup.org/onlinepubs/9699919799/functions/wordexp.html
-version: 2026.11.24
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libwordexp-2026.11.24-android-37-arm64-v8a.release.tar.xz
-bin-sha: 7a2cf69906f1f387cd5dadf726697698fe738a47bc511b7298966da14f3c5a2b
+version: 2026.12.06
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libwordexp-2026.12.06-android-37-arm64-v8a.release.tar.xz
+bin-sha: 04e9007db033249e88ac1ef868dddc2c00bb9267d2b12680b647dfa24922f58e

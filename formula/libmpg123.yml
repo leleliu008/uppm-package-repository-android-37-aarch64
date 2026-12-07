@@ -1,5 +1,5 @@
 summary: MP3 player
 webpage: https://www.mpg123.de/
-version: 1.33.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libmpg123-1.33.7-android-37-arm64-v8a.release.tar.xz
-bin-sha: d639795e5d8912e49bcf7caeb154a8b7822001f0bb52d1d796e11fb4771e968f
+version: 1.34.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libmpg123-1.34.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 033644ea92dbc4c37c366c339b5b3a1c764b391a1f61a65ede2d917b15db770c

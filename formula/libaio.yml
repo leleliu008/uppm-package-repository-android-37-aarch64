@@ -1,5 +1,5 @@
 summary: Linux-native asynchronous I/O access library
 webpage: https://pagure.io/libaio
 version: 0.3.113
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libaio-0.3.113-android-37-arm64-v8a.release.tar.xz
-bin-sha: 7fdae1062f4095129d4dd1102a3421f49517586edce88960132ee5757ffe6102
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libaio-0.3.113-android-37-arm64-v8a.release.tar.xz
+bin-sha: 49ba4e70cb49de32eaa53f2e18ad1b4826b16f4386627b1c3cd64e25aad00a70

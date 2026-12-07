@@ -1,5 +1,5 @@
 summary: Lightning Network Daemon
 webpage: http://dev.lightning.community/
 version: 0.15.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/lnd-0.15.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 0cd39864a093b569035a49d8c72105d468777ba17bd1c9eee21f42653c6b7d5c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/lnd-0.15.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 3937b95e8a6b727228ce7d697e3a5f4662111843929b090aeb36706a575053b7

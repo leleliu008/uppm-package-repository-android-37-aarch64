@@ -1,5 +1,5 @@
 summary: Geometry Engine
 webpage: https://trac.osgeo.org/geos
-version: 3.15.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libgeos-3.15.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 2280c206ae94bad5348da585223f628ca0e678f5d70b9ce8b04c3f27b81fcbf6
+version: 3.15.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libgeos-3.15.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 9e5dd6274eda525cb40c9fc0d58681618b8bdd58071a7af0a2b4ecfc2c5c29b8

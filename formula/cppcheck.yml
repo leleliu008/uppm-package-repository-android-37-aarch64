@@ -1,5 +1,5 @@
 summary: A static analysis tool for C/C++ code
 webpage: https://sourceforge.net/projects/cppcheck
 version: 2.22.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/cppcheck-2.22.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 84fc4c2052e4da95652945ebb790e5b583f6c4a812d051f85e99153204324414
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/cppcheck-2.22.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 4cdbb59b13efabd60d1a23714b930dadf6c89be9510c479c6dbddccf44e9d77e

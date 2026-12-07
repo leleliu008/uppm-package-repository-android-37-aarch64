@@ -1,5 +1,5 @@
 summary: DCE compatible Universally Unique Identifier library
 webpage: https://mirrors.edge.kernel.org/
 version: 2.40.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.11.26.1/libsmartcols-2.40.2-android-37-arm64-v8a.release.tar.xz
-bin-sha: 1d47a21fe05fb6f488a18162708a710c22dadb2380d382efe5d05f5fb3da53bd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libsmartcols-2.40.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: c93799c06162a678e39693f5726963f632ec0415c32f9cd67dc706606f7cb0f6

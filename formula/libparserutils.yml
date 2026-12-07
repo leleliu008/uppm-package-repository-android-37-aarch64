@@ -1,0 +1,5 @@
+summary: Library for building efficient parsers
+webpage: https://www.netsurf-browser.org/projects/libparserutils/
+version: 0.2.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.07.1/libparserutils-0.2.5-android-37-arm64-v8a.release.tar.xz
+bin-sha: 42ef96580d93ba0c7083768076a3a7b7e4d1364098da3ce388a7640139e10a17
