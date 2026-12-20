@@ -1,0 +1,5 @@
+summary: provide some missing posix threading functions for NDK
+webpage: https://github.com/tux-mind/libbthread
+version: 0.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libbthread-0.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: 597c0d05c3f950afd182bca4d55f95e1d960f896e4749ded2cd75dc310ae6e1b

@@ -1,0 +1,5 @@
+summary: ISO AAC audio decoder
+webpage: https://freewareadvancedaudio.github.io
+version: 2.12.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/faad2-2.12.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: ec16879c2b55e0abdf04951fc7791485b791cb83a1182fd414ff4f34c048b651

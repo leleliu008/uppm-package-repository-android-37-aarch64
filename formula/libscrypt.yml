@@ -1,0 +1,5 @@
+summary: A shared library that implements scrypt() functionality - a replacement for bcrypt()
+webpage: https://github.com/technion/libscrypt
+version: 1.22
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libscrypt-1.22-android-37-arm64-v8a.release.tar.xz
+bin-sha: 035968ced56934a7720a043fe95dc8887a5a20a9aac9166213adee4960f95381

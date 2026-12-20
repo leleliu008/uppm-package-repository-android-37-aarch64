@@ -1,0 +1,5 @@
+summary: A command-line interface for Jfrog Artifactory and Bintray
+webpage: https://www.jfrog.com/confluence/display/CLI/JFrog+CLI
+version: 2.138.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/jfrog-cli-2.138.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 3408f39a11057126e3b4ba432ee12f198742b5e8de49f879e91384c35bfeada6

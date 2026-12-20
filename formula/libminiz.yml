@@ -1,0 +1,5 @@
+summary: A lossless, high performance data compression library in a single source file that implements the zlib (RFC 1950) and Deflate (RFC 1951) compressed data format specification standards
+webpage: https://github.com/richgel999/miniz
+version: 3.1.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libminiz-3.1.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: 9a6a0b719e432c4ecc9cec9aaa59fc2361c54d9ca891f43ff4751a5bfd40d74d

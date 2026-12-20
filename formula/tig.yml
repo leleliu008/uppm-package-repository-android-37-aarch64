@@ -1,0 +1,5 @@
+summary: Text interface for Git repositories
+webpage: https://jonas.github.io/tig
+version: 2.6.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/tig-2.6.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: faf76e5e47477fb0c6b6f067e859bee8993a44de08afb4cdcbe15c0473d8070a

@@ -1,0 +1,5 @@
+summary: A command-line tool for converting Commonmark Markdown to Gemtext
+webpage: https://sr.ht/~kota/gemgen/
+version: 0.6.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/gemgen-0.6.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 3e7d53ead5e8ec98551d6af48ebe80f75589cbbc388509c79b75b007fad48380

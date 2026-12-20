@@ -1,0 +1,5 @@
+summary: An audio sample rate conversion library
+webpage: https://github.com/libsndfile/libsamplerate
+version: 0.2.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libsamplerate-0.2.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: 150e930207ae6595828a8daae91d25995760e12174941fad06fc9370a785f96d

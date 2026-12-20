@@ -1,0 +1,5 @@
+summary: BoringSSL CLI
+webpage: https://boringssl.googlesource.com/boringssl/
+version: 0.20261208.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/bssl-0.20261208.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 34eb43363cbdc690d69a6c5d5eeeaab4cd29ca93e0a956b9d5c27d58324110af

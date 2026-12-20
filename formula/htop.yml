@@ -1,0 +1,5 @@
+summary: Improved top (interactive process viewer)
+webpage: https://htop.dev
+version: 3.5.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/htop-3.5.3-android-37-arm64-v8a.release.tar.xz
+bin-sha: 5c4f857056876353c4957df456df9cd424ab532cf31be39c6e756eb4608b22f7

@@ -1,0 +1,5 @@
+summary: Fly through your shell history
+webpage: https://github.com/cantino/mcfly
+version: 0.9.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/mcfly-0.9.4-android-37-arm64-v8a.release.tar.xz
+bin-sha: 254f1228b37e06ede2462518dc83d0e13a1f1062d01129fd8f03f0c94b615a6c

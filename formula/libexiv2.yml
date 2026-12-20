@@ -1,0 +1,5 @@
+summary: C++ library to read, write, delete and modify Exif, IPTC, XMP and ICC image metadata
+webpage: https://exiv2.org/
+version: 0.28.9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libexiv2-0.28.9-android-37-arm64-v8a.release.tar.xz
+bin-sha: 58a2f4a31f1ba7baf9c105f4f9d2befcd49a7c3825ee1290a01f1c8751b047ca

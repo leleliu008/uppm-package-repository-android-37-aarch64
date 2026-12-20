@@ -1,0 +1,5 @@
+summary: Obfuscate Go builds
+webpage: https://github.com/burrowers/garble
+version: 0.18.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/garble-0.18.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 4c262cb7df96c2371e3b2c5832a9f28aaf1c9718168b447f8d531a10364d007d

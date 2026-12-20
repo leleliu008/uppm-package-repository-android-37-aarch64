@@ -1,0 +1,5 @@
+summary: Utility to check whether MAC addresses are already taken on a LAN
+webpage: https://github.com/ThomasHabets/arping
+version: 2.29
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/arping-2.29-android-37-arm64-v8a.release.tar.xz
+bin-sha: 24495363d209bb643ea1b49ffef70e13bf5eab07feca3df006ef2fd1a5f55cb5

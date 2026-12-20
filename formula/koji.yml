@@ -1,0 +1,5 @@
+summary: An interactive CLI for creating conventional commits
+webpage: https://github.com/cococonscious/koji
+version: 3.4.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/koji-3.4.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: f4ae31781818a49d0fa22d8bd93b43f9027e6ef3cc2756af57d911a3ee38cb81

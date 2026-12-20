@@ -1,0 +1,5 @@
+summary: A collection of command-line tools for interacting with high-throughput sequencing data
+webpage: https://www.htslib.org/
+version: 1.25
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/samtools-1.25-android-37-arm64-v8a.release.tar.xz
+bin-sha: 15d33e51998c5ea58d7746451856f65f208005cdfff4a97e515bab4dd391be10

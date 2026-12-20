@@ -1,0 +1,5 @@
+summary: ISO AAC audio encoder
+webpage: https://sourceforge.net/projects/faac
+version: 3.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libfaac-3.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 7dedddaa81bace09923c26e27976041233895ea9837688a0310da3d1f1070fd7

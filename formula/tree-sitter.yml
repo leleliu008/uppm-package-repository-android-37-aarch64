@@ -1,0 +1,5 @@
+summary: A parser generator tool
+webpage: https://tree-sitter.github.io/
+version: 0.27.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/tree-sitter-0.27.3-android-37-arm64-v8a.release.tar.xz
+bin-sha: 215aae0793e59a97fc9d7379cf82509288aad06d7cfb56c46e940209089ba658

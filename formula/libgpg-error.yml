@@ -1,0 +1,5 @@
+summary: Common error values for all GnuPG components
+webpage: https://www.gnupg.org/related_software/libgpg-error
+version: 1.62
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libgpg-error-1.62-android-37-arm64-v8a.release.tar.xz
+bin-sha: 4bb9315e9c9854fc8cd7aec3724550aaff809e671846a830a06ca098a7333e2f

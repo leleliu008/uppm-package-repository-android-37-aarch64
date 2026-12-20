@@ -1,0 +1,5 @@
+summary: A tiny command line DNS client with support for UDP, TCP, DoT, DoH, DoQ and ODoH
+webpage: https://github.com/natesales/q
+version: 0.19.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/q-0.19.12-android-37-arm64-v8a.release.tar.xz
+bin-sha: a1036eec56f1dd0ffb06b05767b1c93ac117e37b80604489a38a6d7edd4d8847

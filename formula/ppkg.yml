@@ -1,0 +1,5 @@
+summary: A portable package manager for Unix-like systems
+webpage: https://github.com/leleliu008/ppkg
+version: 0.1000.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/ppkg-0.1000.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: 6423826a8621e99222db4c08828dda0cb32c448da0b996c83c8224f8e686a8f2

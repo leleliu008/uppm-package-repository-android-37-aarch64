@@ -1,0 +1,5 @@
+summary: Maintained ctags implementation
+webpage: https://github.com/universal-ctags/ctags
+version: 2026.12.20
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/uctags-2026.12.20-android-aarch64.release.tar.xz
+bin-sha: a14ccee94e15153635453031b3fa99a4d460f788fd65d1130049880af2d4e0f5

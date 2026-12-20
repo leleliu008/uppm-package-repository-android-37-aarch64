@@ -1,0 +1,5 @@
+summary: Protocol Buffers(data interchange format) compiler and library developed by Google
+webpage: https://github.com/protocolbuffers/protobuf
+version: 37.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/protobuf-37.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 604e129c94d342dd8f0a27e92323b864e319e30201cde276a5680d3c6ba3a2e6

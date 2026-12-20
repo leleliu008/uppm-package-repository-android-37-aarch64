@@ -1,0 +1,5 @@
+summary: Net top tool grouping bandwidth per process
+webpage: https://raboof.github.io/nethogs/
+version: 0.9.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/nethogs-0.9.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: f6f671060ef364890e91cf9eac0f2e31298c9001002f9922ed3987b379b988bc

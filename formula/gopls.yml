@@ -1,0 +1,5 @@
+summary: Language server for the Go language
+webpage: https://github.com/golang/tools/tree/master/gopls
+version: 0.25.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/gopls-0.25.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 2c412f70b0619ff52a36244c4cd9abefa4f97d8a6c5c61f197366c5adea52f82

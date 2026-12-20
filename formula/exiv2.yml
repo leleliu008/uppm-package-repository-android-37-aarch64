@@ -1,0 +1,5 @@
+summary: A command-line utility to read, write, delete and modify Exif, IPTC, XMP and ICC image metadata
+webpage: https://exiv2.org/
+version: 0.28.9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/exiv2-0.28.9-android-37-arm64-v8a.release.tar.xz
+bin-sha: 9ce2a4700062abcdcc24a71ae8c0ac11417f0edab5ec3e7a64bc4856e0eac6fa

@@ -1,0 +1,5 @@
+summary: A command-line tool to render your source code into a beautiful image
+webpage: https://github.com/Aloxaf/silicon
+version: 0.5.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/silicon-0.5.3-android-37-arm64-v8a.release.tar.xz
+bin-sha: aab3234ddd37ec8a489b899eb6d19a5d1874cafd3f4dc7dd0ddef4438340060b

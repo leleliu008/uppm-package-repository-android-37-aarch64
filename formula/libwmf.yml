@@ -1,0 +1,5 @@
+summary: Library for converting WMF (Window Metafile Format) files
+webpage: https://wvware.sourceforge.net/libwmf.html
+version: 0.2.17
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libwmf-0.2.17-android-37-arm64-v8a.release.tar.xz
+bin-sha: ed13a234988c5fb579b601705f8149b34aea310beb0a1a5d6cf4424e5a8cd537

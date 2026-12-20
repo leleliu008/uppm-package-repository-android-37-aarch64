@@ -1,0 +1,5 @@
+summary: Z Shell
+webpage: https://www.zsh.org
+version: 5.9.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.2/zsh-5.9.3-android-37-arm64-v8a.release.tar.xz
+bin-sha: 118ec4a3c3d6eaccd019546b9b0afa7c43957a47b8c859319c46cf4167637dd0

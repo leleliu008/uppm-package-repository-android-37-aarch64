@@ -1,0 +1,5 @@
+summary: A HTTP server to execute shell commands
+webpage: https://github.com/msoap/shell2http
+version: 1.18.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/shell2http-1.18.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: f25577b9ce288051bb0659a8e954b6b379b93fc750d26c81da844a4276bc37fa

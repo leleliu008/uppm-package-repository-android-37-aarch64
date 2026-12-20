@@ -1,0 +1,5 @@
+summary: Zip file manipulation library with minizip 1.x compatibility layer
+webpage: https://github.com/zlib-ng/minizip-ng
+version: 4.2.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libminizip-ng-4.2.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: e2df655cd16c5a1a60377f54a109381543446efac281728efe95a158938fe878

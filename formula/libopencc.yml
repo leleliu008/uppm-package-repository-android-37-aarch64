@@ -1,0 +1,5 @@
+summary: Simplified-traditional Chinese conversion tool
+webpage: https://github.com/BYVoid/OpenCC
+version: 1.2.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libopencc-1.2.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 91173e12496db9bc07b634e4ae57e1da6cc6fd7e6c3a3e269b1d5a919d564a17

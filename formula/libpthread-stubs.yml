@@ -1,0 +1,5 @@
+summary: X.Org pthread-stubs.pc
+webpage: https://xorg.freedesktop.org/
+version: 0.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libpthread-stubs-0.5-android-aarch64.release.tar.xz
+bin-sha: 13b1bbf86311765c878910601763ea4fcaeeee607246bcf5af59781a98c739d0

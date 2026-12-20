@@ -1,0 +1,5 @@
+summary: A small library to interface with ALSA in the Linux kernel
+webpage: https://github.com/tinyalsa/tinyalsa
+version: 2.0.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/tinyalsa-2.0.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: a1fde7f73a23b0d865fb1c534c38f05555c0e576553169413e8ec9585acb3487

@@ -1,0 +1,5 @@
+summary: Universal Prebuild Package Manager
+webpage: https://github.com/leleliu008/uppm
+version: 0.17.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/uppm-0.17.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: e35540dcdb40e3ac40aa63d1910aad22e4cc57f77b679dc3f936ba52d0064501

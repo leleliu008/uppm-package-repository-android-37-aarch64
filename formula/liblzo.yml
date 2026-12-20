@@ -1,0 +1,5 @@
+summary: A portable lossless data compression library written in ANSI C
+webpage: https://www.oberhumer.com/opensource/lzo
+version: 2.10
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/liblzo-2.10-android-37-arm64-v8a.release.tar.xz
+bin-sha: 17eb4b1ea0410e1b08c10d2d926b1fca6993ade2352ad93ff85206565be73a1f

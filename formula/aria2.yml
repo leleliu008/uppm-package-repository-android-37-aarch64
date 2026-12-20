@@ -1,0 +1,5 @@
+summary: A lightweight multi-protocol & multi-source, cross platform download utility
+webpage: https://aria2.github.io
+version: 1.37.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/aria2-1.37.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 07eb3e252a526770657011ec60b7d79e6ba57859dadb95ced312589f0544e2a6

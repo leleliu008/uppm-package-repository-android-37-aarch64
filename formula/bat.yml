@@ -1,0 +1,5 @@
+summary: Clone of cat(1) with syntax highlighting and Git integration
+webpage: https://github.com/sharkdp/bat
+version: 0.27.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/bat-0.27.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 2fc48945cf0a31a15053a1c2f44af4aa3ce36776a212b24c0bd6c2a7a6cf5a10

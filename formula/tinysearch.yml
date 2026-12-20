@@ -1,0 +1,5 @@
+summary: A lightweight, fast, full-text search engine for static websites built with Rust and Wasm
+webpage: https://github.com/tinysearch/tinysearch
+version: 0.11.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/tinysearch-0.11.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 44022aedb2bf6acbf8d3c588078ff39b00f9cad969dd0156228eea6ed2fc7f7a

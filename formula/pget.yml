@@ -1,0 +1,5 @@
+summary: The fastest file download client
+webpage: https://github.com/Code-Hex/pget
+version: 0.2.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/pget-0.2.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 91c5e1ab0f51de27a1e5836b78f7c169599c479169168851a783a17947a4ac5a

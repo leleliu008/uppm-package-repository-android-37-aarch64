@@ -1,0 +1,5 @@
+summary: A collection of tools for glib
+webpage: https://developer.gnome.org/glib
+version: 2.90.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/glib-tools-2.90.3-android-37-arm64-v8a.release.tar.xz
+bin-sha: 029f02079ece4a8932b103ec5f514a769362316351c15fbdf9598592761a25f0

@@ -1,0 +1,5 @@
+summary: Low level NFC SDK and Programmers API
+webpage: https://github.com/nfc-tools/libnfc
+version: 1.8.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libnfc-1.8.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: cab88148f3d430289777adbeeddb449f6e1d8dd5f418f25cd6c5dafd9278d2d8

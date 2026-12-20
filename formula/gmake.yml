@@ -1,0 +1,5 @@
+summary: Utility for directing compilation
+webpage: https://www.gnu.org/software/make
+version: 4.4.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/gmake-4.4.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 0319fb66e15390852dae5ac430f6da022f19e6075cb60f7338510e1371bb14ab

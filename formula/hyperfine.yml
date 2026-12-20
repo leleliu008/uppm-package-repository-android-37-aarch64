@@ -1,0 +1,5 @@
+summary: A command-line tool for benchmarking
+webpage: https://github.com/sharkdp/hyperfine
+version: 2.0.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/hyperfine-2.0.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 6b09a0804b33e7eac11a13e06f7f8d3ae3fbbbeb692414386950f7d25833a26d

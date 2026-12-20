@@ -1,0 +1,5 @@
+summary: A parallel implementation of gzip for modern multi-processor, multi-core machines
+webpage: https://github.com/madler/pigz
+version: 2.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/pigz-2.8-android-37-arm64-v8a.release.tar.xz
+bin-sha: aab439a393d7f3bc38fa3bfbff0a1f907cc698c79fea27c30135b73c27d4b2b6

@@ -1,0 +1,5 @@
+summary: Fast port scanner
+webpage: https://github.com/projectdiscovery/naabu
+version: 2.8.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/naabu-2.8.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 31a58410369829b7b14aee82fc1f5136dbd9a1b1ba28d068a03af6ff1e88cdae

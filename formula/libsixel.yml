@@ -1,0 +1,5 @@
+summary: A SIXEL encoder/decoder
+webpage: https://github.com/libsixel/libsixel
+version: 1.10.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libsixel-1.10.5-android-37-arm64-v8a.release.tar.xz
+bin-sha: 1adec93eea26566154075f7128c0cd6dfb5d221be9348374f19ca989933994d6

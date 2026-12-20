@@ -1,0 +1,5 @@
+summary: A fancy terminal browser for the Gemini protocol
+webpage: https://github.com/makew0rld/amfora
+version: 1.11.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/amfora-1.11.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: d8fee9f98c5f1f11d89d6fbf6b46a0a44bb42fdf04e2ff915739e8db375f1985

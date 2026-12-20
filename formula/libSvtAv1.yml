@@ -1,0 +1,5 @@
+summary: AV1 encoder
+webpage: https://gitlab.com/AOMediaCodec/SVT-AV1
+version: 4.3.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libSvtAv1-4.3.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 8d50db6f0dd86b0cdfcf7c717fd9b20e66a4f33c53706419ad37f4f1aa90a06f

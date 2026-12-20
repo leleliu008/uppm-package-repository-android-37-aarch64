@@ -1,0 +1,5 @@
+summary: Library for manipulating PNG images
+webpage: http://www.libpng.org/pub/png/libpng.html
+version: 1.6.59
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libpng-1.6.59-android-37-arm64-v8a.release.tar.xz
+bin-sha: bcbb1ab760b3e3398c763aa911ee2277b5d6c84e8f8a052fc8ed6fc5d38f02ba

@@ -1,0 +1,5 @@
+summary: A generic-purpose lossless compression algorithm by Google
+webpage: https://github.com/google/brotli
+version: 1.2.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/brotli-1.2.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 39784b22fefb23c127a4c997d31808faf041a80a973eaba6b0c396fa1cb256ba

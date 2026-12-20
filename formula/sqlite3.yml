@@ -1,0 +1,5 @@
+summary: A command-line tool for interacting with SQLite databases
+webpage: https://sqlite.org/
+version: 3.55.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/sqlite3-3.55.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 8beff7aa796f68e54ce9b41e7556ff2e7928ec8d549b3f52e8a507ec90a6b83a

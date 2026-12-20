@@ -1,0 +1,5 @@
+summary: Run your GitHub Actions locally
+webpage: https://github.com/nektos/act
+version: 0.2.99
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/act-0.2.99-android-37-arm64-v8a.release.tar.xz
+bin-sha: 5d60bbe6a4e0a5670759de763a5a2a47ff571033d267983fe933994b49c454ae

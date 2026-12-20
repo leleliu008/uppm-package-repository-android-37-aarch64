@@ -1,0 +1,5 @@
+summary: C library to provide abstract access to various archives
+webpage: https://icculus.org/physfs/
+version: 3.2.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libphysfs-3.2.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 9d460cbac7976f6904befeb85530f94f7de6ef056e92dfe12ca11eabc2936cec

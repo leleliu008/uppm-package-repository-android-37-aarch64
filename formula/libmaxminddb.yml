@@ -1,0 +1,5 @@
+summary: C library for the MaxMind DB file format
+webpage: https://github.com/maxmind/libmaxminddb
+version: 1.14.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libmaxminddb-1.14.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: 5afa41bf5400f75eef3889c14363ed93b298a00d0731d92e0370d55b982c203b

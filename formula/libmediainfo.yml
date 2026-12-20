@@ -1,0 +1,5 @@
+summary: Unified display of technical and tag data for audio/video
+webpage: https://mediaarea.net/
+version: 26.12
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libmediainfo-26.12-android-37-arm64-v8a.release.tar.xz
+bin-sha: 696f00c699594f3a048d676f8cdcce92842b5979e4068c2ed2682c287f12d197

@@ -1,0 +1,5 @@
+summary: Insanely fast image printing in your terminal
+webpage: https://github.com/posva/catimg
+version: 2.8.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/catimg-2.8.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: c58fe895981e7fc9218448ad0b7a4545da51f4ca332bad9e5ac401c2d3372247
