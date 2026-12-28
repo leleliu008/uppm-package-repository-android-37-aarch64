@@ -1,5 +1,5 @@
 summary: C XSLT library for GNOME
 webpage: https://gitlab.gnome.org/GNOME/libxslt
 version: 1.1.45
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libxslt-1.1.45-android-37-arm64-v8a.release.tar.xz
-bin-sha: 609caec0979a8823773bcad3bd5789f2d7614a08ff97dc650d5efe2770f9c378
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.28.1/libxslt-1.1.45-android-37-arm64-v8a.release.tar.xz
+bin-sha: 735a417d1859995a408b6d3700cb3d8bad72fc8022dc7fb1ee5195e8600fc8d7

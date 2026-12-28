@@ -1,5 +1,5 @@
 summary: C library to communicate with iOS devices natively
 webpage: https://www.libimobiledevice.org/
 version: 1.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libimobiledevice-1.4.0-android-37-arm64-v8a.release.tar.xz
-bin-sha: 100633775b155e03e084e4097a5c796ff787d87df4a76ffb8051747c99619681
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.28.1/libimobiledevice-1.4.0-android-37-arm64-v8a.release.tar.xz
+bin-sha: 953ca1ea4d952675d2451a49e0007478d40a1dc2218fb7d6f359fe5e0668a17e

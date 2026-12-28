@@ -1,5 +1,5 @@
 summary: Library for JSON, based on GLib
 webpage: https://gitlab.gnome.org/GNOME/json-glib
 version: 1.10.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/json-glib-1.10.8-android-37-arm64-v8a.release.tar.xz
-bin-sha: ece4a8aa976537bcf6bded8e725b9ee4c7a41dd9e796b425c5970cc2e92830d0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.28.1/json-glib-1.10.8-android-37-arm64-v8a.release.tar.xz
+bin-sha: 4570c8d173670f3064bcc8d1d9063cc1c37123a776bc2c58a1da1373968d60ca

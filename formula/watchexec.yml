@@ -1,5 +1,5 @@
 summary: Execute commands when watched files change
 webpage: https://github.com/watchexec/watchexec
 version: 2.9.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/watchexec-2.9.1-android-37-arm64-v8a.release.tar.xz
-bin-sha: 2a66511285f912f6c825d5c5e44db549d72be814ac0422783893c036a873533d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.28.1/watchexec-2.9.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: fab1820a0b89b44d275b979c3b829287eb5baf69cb4a9dd02397a9f2bc79b017

@@ -1,5 +1,5 @@
 summary: An open-source library for manipulating ID3v1 and ID3v2 tags
 webpage: https://id3lib.sourceforge.io
 version: 3.8.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/id3lib-3.8.3-android-37-arm64-v8a.release.tar.xz
-bin-sha: 0c7725c202491c55a6d32b9dba98a7ee50889d9ce136a50380db3730cc8cbfe1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.28.1/id3lib-3.8.3-android-37-arm64-v8a.release.tar.xz
+bin-sha: df81d93d39581174a6643d5c565385c5ef166132dcdd6ceae3f46137e3aee2ca

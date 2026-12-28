@@ -1,5 +1,5 @@
 summary: Audio codec designed for speech
 webpage: https://speex.org
 version: 1.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libspeex-1.2.1-android-37-arm64-v8a.release.tar.xz
-bin-sha: 6be75505368ba0a325f99c97cd2cfc56eb11d816291dcb3f161d9cb439f1cfa7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.28.1/libspeex-1.2.1-android-37-arm64-v8a.release.tar.xz
+bin-sha: dbed79810278bf06e87829ef19ba7a939f38127ac17bb21c558cb379ec07ffb6

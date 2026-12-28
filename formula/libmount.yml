@@ -1,5 +1,5 @@
 summary: DCE compatible Universally Unique Identifier library
 webpage: https://mirrors.edge.kernel.org/
 version: 2.40.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libmount-2.40.2-android-37-arm64-v8a.release.tar.xz
-bin-sha: 3d74a282ebd42e3417a37e750f6206598de4085b717dd4e7a53395e6168a2559
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.28.1/libmount-2.40.2-android-37-arm64-v8a.release.tar.xz
+bin-sha: c44fea1184c2c78f1ebd619987417a9bf12cb3f9b8a731751e0729a7dd25373d

@@ -1,5 +1,5 @@
 summary: A Minimal, Header only Modern c++ library for terminal goodies
 webpage: https://github.com/agauniyal/rang
 version: 3.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/rang-3.3-android-aarch64.release.tar.xz
-bin-sha: 5f1ea42379622a49e168e623c256a7fcffad6703a71e0d8c8c8db7f0528f0cd3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.28.1/rang-3.3-android-aarch64.release.tar.xz
+bin-sha: 9f357381ce9c0fbd95371cbbba802ce74182e4f1467bfe1411e55774c874cfa6

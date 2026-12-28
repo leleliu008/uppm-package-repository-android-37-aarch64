@@ -1,5 +1,5 @@
 summary: A general purpose TCP-IP emulator used by virtual machine hypervisors to provide virtual networking services
 webpage: https://gitlab.freedesktop.org/slirp/
-version: 4.9.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.20.1/libslirp-4.9.8-android-37-arm64-v8a.release.tar.xz
-bin-sha: 638cc5ad77285b6226d7c225b518e1606bd44569d58f4c275b61305995e1c0b6
+version: 4.9.9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-37-aarch64/releases/download/2026.12.28.1/libslirp-4.9.9-android-37-arm64-v8a.release.tar.xz
+bin-sha: c5ce2ce509ed87a4ebd81372b70728f31333a1ce6d25bff89da65dfe4cb0ff89
